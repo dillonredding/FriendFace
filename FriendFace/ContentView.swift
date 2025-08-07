@@ -31,7 +31,7 @@ struct ContentView: View {
                     }
                 }
                 .toolbar {
-                    Menu("Filter", systemImage: "arrow.up.arrow.down") {
+                    Menu("Filter", systemImage: "line.3.horizontal.decrease") {
                         Picker("Filter Users", selection: $userState) {
                             Label("Show All", systemImage: "person.crop.circle")
                                 .tag(UserState.any)
